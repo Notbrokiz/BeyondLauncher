@@ -1,0 +1,9 @@
+[package]
+name = "beyond-launcher-desktop"
+version = "0.1.0"
+edition = "2021"
+build = "build.rs"
+
+[dependencies]
+launcher-core = { path = "../../crates/launcher-core" }
+slint = "1.9"
